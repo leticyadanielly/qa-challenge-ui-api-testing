@@ -1,0 +1,17 @@
+{
+    "id": "qa-env",
+    "name": "QA Environment",
+    "values": [
+      {
+        "key": "baseUrl",
+        "value": "https://restful-booker.herokuapp.com",
+        "enabled": true
+      },
+      {
+        "key": "token",
+        "value": "",
+        "enabled": true
+      }
+    ]
+  }
+  

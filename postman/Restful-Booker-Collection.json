@@ -1,0 +1,52 @@
+{
+    "info": {
+      "name": "Restful Booker API",
+      "_postman_id": "123456",
+      "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+      {
+        "name": "Auth",
+        "request": {
+          "method": "POST",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"username\": \"admin\",\n  \"password\": \"password123\"\n}"
+          },
+          "url": {
+            "raw": "{{baseUrl}}/auth",
+            "host": ["{{baseUrl}}"],
+            "path": ["auth"]
+          }
+        }
+      },
+      {
+        "name": "Create Booking",
+        "request": {
+          "method": "POST",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"firstname\": \"QA\",\n  \"lastname\": \"Tester\",\n  \"totalprice\": 100,\n  \"depositpaid\": true,\n  \"bookingdates\": {\n    \"checkin\": \"2026-05-01\",\n    \"checkout\": \"2026-05-10\"\n  },\n  \"additionalneeds\": \"Breakfast\"\n}"
+          },
+          "url": {
+            "raw": "{{baseUrl}}/booking",
+            "host": ["{{baseUrl}}"],
+            "path": ["booking"]
+          }
+        }
+      }
+    ]
+  }
+  
